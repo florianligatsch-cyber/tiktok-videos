@@ -16,3 +16,6 @@ Regeln fuer -Storybot-: komplett Englisch (Stimme, Untertitel, Schilder, Caption
 Keine bekannten Figuren, Marken oder echten Personen.
 
 Schon verwendet auf -Storybot-: 60 seconds left to exist (Namen/verschwinden, Emma).
+
+## Plan
+`plan-storybot.json`: pro Video ein Eintrag mit `termin` ("JJJJ-MM-TT 09:00" oder "18:00", Berliner Zeit), `titel`, `status` ("bereit"), `video_url` (raw-Adresse mit Commit-Hash) und `caption`. Pro Termin hoechstens ein Eintrag.

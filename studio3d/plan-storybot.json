@@ -1,0 +1,16 @@
+{
+  "kanal": "-Storybot-",
+  "windsor_konto": "_000UnamR9NNoB-JYxjsmFXVsu-K4pqBQCFe",
+  "sprache": "en",
+  "termine": ["09:00", "18:00"],
+  "zeitzone": "Europe/Berlin",
+  "videos": [
+    {
+      "termin": "2026-12-30 13:02",
+      "titel": "60 seconds left to exist",
+      "status": "veroeffentlicht",
+      "video_url": "https://raw.githubusercontent.com/florianligatsch-cyber/tiktok-videos/8882e92ed01674235ff3ffb76fcb604806e3e16d/storybot-60-seconds.mp4",
+      "caption": "I have 60 seconds left to exist… 🤖⏳ Quick, comment your name before you vanish 👇\n#inthistown #storytime #aistory #animation #plottwist #fyp"
+    }
+  ]
+}
