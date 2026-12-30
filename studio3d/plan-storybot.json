@@ -2,7 +2,10 @@
   "kanal": "-Storybot-",
   "windsor_konto": "_000UnamR9NNoB-JYxjsmFXVsu-K4pqBQCFe",
   "sprache": "en",
-  "termine": ["09:00", "18:00"],
+  "termine": [
+    "09:00",
+    "18:00"
+  ],
   "zeitzone": "Europe/Berlin",
   "videos": [
     {
@@ -11,6 +14,13 @@
       "status": "veroeffentlicht",
       "video_url": "https://raw.githubusercontent.com/florianligatsch-cyber/tiktok-videos/8882e92ed01674235ff3ffb76fcb604806e3e16d/storybot-60-seconds.mp4",
       "caption": "I have 60 seconds left to exist… 🤖⏳ Quick, comment your name before you vanish 👇\n#inthistown #storytime #aistory #animation #plottwist #fyp"
+    },
+    {
+      "termin": "2026-12-30 18:00",
+      "titel": "I am worth exactly zero dollars",
+      "status": "bereit",
+      "video_url": "https://raw.githubusercontent.com/florianligatsch-cyber/tiktok-videos/324caacf65b354d51ba5d3b27f8b28bc98cad116/storybot-zero-dollars.mp4",
+      "caption": "Everyone in this town has a price tag… mine says $0 🏷️🤖 Wait for the end. Tag someone who is priceless 👇\n#inthistown #storytime #aistory #animation #plottwist #fyp"
     }
   ]
 }
