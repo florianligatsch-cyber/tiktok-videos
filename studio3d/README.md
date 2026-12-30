@@ -1,0 +1,18 @@
+# Studio 3D: Storybot-Stil (Roblox-artige Blockfiguren, Kino-Licht)
+
+Damit entstanden "60 seconds left to exist" (-Storybot-, `shots.js`) und "1 gegen 3" (`beispiel-kampf/`).
+Alles in ein Arbeitsverzeichnis kopieren, dazu `mkdir v st`.
+
+1. **Stimmen** (Speko `audio_synthesize`): jede Zeile ein eigener Aufruf, in Reihenfolge der Story. Die WAVs landen in /tmp/claude-tool-results/.
+   Englisch, Anbieter `inworld`: **Storybot = `Alex` (immer gleich lassen)**, Baecker/Mann = `Edward`, Frau = `Ashley`, Maedchen = `Sarah`. Ein Video kostet rund 0,03 $.
+2. **Zeitplan** (`prep.py`): Zeilen in `T`, Pausen nach Zeile in `gap`, Tonhoehe je Zeile in `af`. Nimmt die neuesten N WAV-Dateien (N oben bei `[-24:]` an die Zeilenzahl anpassen). Ergebnis `v/*.wav`, `tl.json`. `a(zeile,satzteil)` und `b(...)` liefern Start und Ende fuer Bild und Ton.
+3. **Bild** (`shots.js`): je Einstellung ein `s(startzeit,(u,q)=>{...})`. Zuerst `cm(...)` (Kamera), dann `town()` oder `roof()`, dann Figuren: `B(...)` = Storybot, `h2/ch(...)` = Menschen, `kid(...)` = Emma, `fade(...)` = Aufloesen in Wuerfel. Kopfhoehe liegt bei y = 5. Gesichter: 9 frech, 10 froh, 12 traurig, 14 erschrocken (Bot); 1 froh, 2 neutral, 3 grinst, 'fShock' (Menschen).
+4. **Pruefen**: `node run.js still all .6 && python3 sh.py 8`, Bilder ansehen: Gesichter frei, nichts verdeckt, Untertitel lesbar.
+5. **Render**: zwei Haelften gleichzeitig im Hintergrund, `node run.js vid 0 H a.mp4` und `node run.js vid H N b.mp4` (N = Dauer * 30). Dauert 35 bis 45 Minuten.
+6. **Ton**: `python3 audio.py` baut `mix.wav` (Musik und Geraeusche an die Zeiten der Story anpassen).
+7. **Zusammensetzen**: concat, `-b:v 5600k -maxrate 9000k`, `loudnorm=I=-14:TP=-1.5`, unter 60 MB.
+
+Regeln fuer -Storybot-: komplett Englisch (Stimme, Untertitel, Schilder, Caption, Hashtags). Storybot ist Erzaehler und Hauptfigur: weisser Blockroboter, Bildschirmgesicht, roter Hoodie, Antenne. Haken in den ersten 2 Sekunden, ueber 60 Sekunden, eine fertige Story mit Wendung, Ende laedt zum Kommentieren ein. Erstes Bild muss auch als Vorschaubild gut aussehen.
+Keine bekannten Figuren, Marken oder echten Personen.
+
+Schon verwendet auf -Storybot-: 60 seconds left to exist (Namen/verschwinden, Emma).
