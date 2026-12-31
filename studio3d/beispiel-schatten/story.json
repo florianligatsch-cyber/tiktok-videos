@@ -1,0 +1,151 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "f": "c1",
+   "t": "My *shadow* just ran *away!* And at *sunset,* I'm gone *forever.*",
+   "gap": 0.12
+  },
+  {
+   "i": 1,
+   "f": "c1",
+   "t": "In this town, if the sun goes *down* and you have no shadow, you *disappear.*",
+   "gap": 0.15
+  },
+  {
+   "i": 2,
+   "f": "c1",
+   "t": "Wait. *There* it is! Hey! Come *back!*",
+   "gap": 0.2
+  },
+  {
+   "i": 3,
+   "f": "c1",
+   "t": "*Ten* minutes left. Excuse me! Did you *see* my shadow?",
+   "gap": 0.3
+  },
+  {
+   "i": 4,
+   "f": "c1",
+   "t": "*Nothing.* She walks right *past* me. How *rude!*",
+   "gap": 0.15
+  },
+  {
+   "i": 5,
+   "f": "c1",
+   "t": "Plan one: I build a *new* one. Out of *cardboard.* Perfect! *Nobody* can tell.",
+   "gap": 0.15
+  },
+  {
+   "i": 6,
+   "f": "ce",
+   "t": "Ugh! Who left this *trash* here?",
+   "gap": 0.12,
+   "pitch": 0.95,
+   "tempo": 1.05
+  },
+  {
+   "i": 7,
+   "f": "c2",
+   "t": "Hey! I'm standing *right* here!",
+   "gap": 0.25
+  },
+  {
+   "i": 8,
+   "f": "c2",
+   "t": "Plan two: a shadow *trap,* with *pizza.* And... *snap!* It *worked!* It caught... *me?*",
+   "gap": 0.35
+  },
+  {
+   "i": 9,
+   "f": "c2",
+   "t": "*One* minute left. And *there* it is. End of the street. And this time, it *stops.*",
+   "gap": 0.15
+  },
+  {
+   "i": 10,
+   "f": "c2",
+   "t": "I grab its *arm.* Why did you *leave* me?!",
+   "gap": 0.25
+  },
+  {
+   "i": 11,
+   "f": "cs",
+   "t": "Leave *you?* You've been *chasing* me all *day!*",
+   "gap": 0.15,
+   "pitch": 0.86,
+   "tempo": 1.08
+  },
+  {
+   "i": 12,
+   "f": "c3",
+   "t": "Of *course* I did! You're *my* shadow!",
+   "gap": 0.3
+  },
+  {
+   "i": 13,
+   "f": "cs",
+   "t": "No. Look *down.*",
+   "gap": 0.4,
+   "pitch": 0.86,
+   "tempo": 1.08
+  },
+  {
+   "i": 14,
+   "f": "c3",
+   "t": "And then he steps into the *light.* A red *hoodie.* A *shiny* face. And my *hands?* They turn *black.*",
+   "gap": 0.4
+  },
+  {
+   "i": 15,
+   "f": "c3",
+   "t": "*He* was never the shadow. *I* am.",
+   "gap": 0.4
+  },
+  {
+   "i": 16,
+   "f": "c3",
+   "t": "That's why nobody *answered* me. That's why the trap caught *me.* And that's why, when the sun goes *down,* I...",
+   "gap": 1.1
+  },
+  {
+   "i": 17,
+   "f": "c4",
+   "t": "*Wait.* Why am I still *here?*",
+   "gap": 0.25
+  },
+  {
+   "i": 18,
+   "f": "cs",
+   "t": "Shadows don't *disappear* at night, silly. They just need someone who leaves a *light* on.",
+   "gap": 0.35,
+   "pitch": 0.86,
+   "tempo": 1.08
+  },
+  {
+   "i": 19,
+   "f": "c4",
+   "t": "So now he *does.* Every single *night.* And we're best *friends.*",
+   "gap": 0.2
+  },
+  {
+   "i": 20,
+   "f": "c4",
+   "t": "But one thing still *bothers* me. If I was standing behind *him* all day, who is standing behind *you?*",
+   "gap": 0.3
+  },
+  {
+   "i": 21,
+   "f": "c4",
+   "t": "Quick, turn *around!* Is yours still *there?* Tell me, before it runs *away!*",
+   "gap": 1.0
+  }
+ ],
+ "tempo": {
+  "c1": 1.1,
+  "c2": 1.1,
+  "c3": 1.1,
+  "c4": 1.1
+ },
+ "pitch": {}
+}
