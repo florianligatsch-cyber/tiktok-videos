@@ -1,0 +1,200 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "f": "b1",
+   "t": "One more *lie,* and my house is *gone!*",
+   "gap": 0.1
+  },
+  {
+   "i": 1,
+   "f": "b1",
+   "t": "In this town, your house *shrinks* every time you *lie.*",
+   "gap": 0.12
+  },
+  {
+   "i": 2,
+   "f": "b1",
+   "t": "The *mayor* lied a lot. Now he lives in a *mailbox.*",
+   "gap": 0.12
+  },
+  {
+   "i": 3,
+   "f": "be",
+   "t": "It's very *spacious* in here!",
+   "gap": 0.4,
+   "pitch": 1.18,
+   "tempo": 1.05
+  },
+  {
+   "i": 4,
+   "f": "b1",
+   "t": "But here's the strange part. I *never* lie. And my house *still* shrinks. Every single morning.",
+   "gap": 0.12
+  },
+  {
+   "i": 5,
+   "f": "b1",
+   "t": "And at *midnight,* they sweep away everything smaller than a *shoebox.*",
+   "gap": 0.15
+  },
+  {
+   "i": 6,
+   "f": "b1",
+   "t": "So *who* is stealing my house?",
+   "gap": 0.25
+  },
+  {
+   "i": 7,
+   "f": "ba",
+   "t": "Morning, Storybot! *How* are you?",
+   "gap": 0.1
+  },
+  {
+   "i": 8,
+   "f": "b2",
+   "t": "I'm *fine!*",
+   "gap": 0.35
+  },
+  {
+   "i": 9,
+   "f": "b2",
+   "t": "Plan one: nothing but the *truth.* All day.",
+   "gap": 0.12
+  },
+  {
+   "i": 10,
+   "f": "b2",
+   "t": "Your cake tastes like *carpet.*",
+   "gap": 0.3
+  },
+  {
+   "i": 11,
+   "f": "be",
+   "t": "Get *out!*",
+   "gap": 0.3,
+   "pitch": 0.95,
+   "tempo": 1.0
+  },
+  {
+   "i": 12,
+   "f": "b2",
+   "t": "The truth *hurts.* And my house? *Smaller* again!",
+   "gap": 0.15
+  },
+  {
+   "i": 13,
+   "f": "b2",
+   "t": "Plan two: I hide in a *bush,* and catch the *thief.*",
+   "gap": 0.2
+  },
+  {
+   "i": 14,
+   "f": "be",
+   "t": "You okay in there, Storybot?",
+   "gap": 0.1,
+   "pitch": 0.88,
+   "tempo": 1.05
+  },
+  {
+   "i": 15,
+   "f": "b2",
+   "t": "Yeah, I'm *fine!*",
+   "gap": 0.4
+  },
+  {
+   "i": 16,
+   "f": "b3",
+   "t": "*One* minute to midnight. And then... a *shadow.* It comes closer. Got *you!*",
+   "gap": 0.2
+  },
+  {
+   "i": 17,
+   "f": "bs",
+   "t": "It's just me. Your house looked *cold.* So I brought it a *blanket.*",
+   "gap": 0.2
+  },
+  {
+   "i": 18,
+   "f": "bs",
+   "t": "Are you *okay?*",
+   "gap": 0.12
+  },
+  {
+   "i": 19,
+   "f": "b3",
+   "t": "Yeah, I'm fi...",
+   "gap": 0.6
+  },
+  {
+   "i": 20,
+   "f": "b3",
+   "t": "*Wait.*",
+   "gap": 0.4
+  },
+  {
+   "i": 21,
+   "f": "b3",
+   "t": "There was never a *thief.* It was two little *words.* I say them every single *day.*",
+   "gap": 0.35
+  },
+  {
+   "i": 22,
+   "f": "bs",
+   "t": "So... how are you, *really?*",
+   "gap": 0.35
+  },
+  {
+   "i": 23,
+   "f": "b3",
+   "t": "*Ten* seconds left. And honestly? I'm *not* fine. I'm tired. And sometimes, I'm really *lonely.*",
+   "gap": 0.45
+  },
+  {
+   "i": 24,
+   "f": "b4",
+   "t": "And my house *grew.* And grew. *Bigger* than ever!",
+   "gap": 0.3
+  },
+  {
+   "i": 25,
+   "f": "b4",
+   "t": "But then, the whole *street* started to shake. Because *everybody* else had been saying it, too.",
+   "gap": 0.2
+  },
+  {
+   "i": 26,
+   "f": "ba",
+   "t": "Honestly? I'm *not* fine either!",
+   "gap": 0.45
+  },
+  {
+   "i": 27,
+   "f": "b4",
+   "t": "And the *mayor?* He got a second *mailbox.*",
+   "gap": 0.25
+  },
+  {
+   "i": 28,
+   "f": "b4",
+   "t": "So. How are *you?* And *careful.* Your house is *listening.*",
+   "gap": 1.0
+  }
+ ],
+ "tempo": {
+  "a1": 1.08,
+  "a2": 1.08,
+  "a3": 1.08,
+  "a4": 1.08,
+  "b1": 1.08,
+  "b2": 1.08,
+  "b3": 1.08,
+  "b4": 1.08,
+  "bs": 1.03,
+  "ba": 1.05
+ },
+ "pitch": {
+  "bs": 1.16,
+  "ba": 1.0
+ }
+}

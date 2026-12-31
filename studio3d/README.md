@@ -15,7 +15,14 @@ Alles in ein Arbeitsverzeichnis kopieren, dazu `mkdir v st`.
 Regeln fuer -Storybot-: komplett Englisch (Stimme, Untertitel, Schilder, Caption, Hashtags). Storybot ist Erzaehler und Hauptfigur: weisser Blockroboter, Bildschirmgesicht, roter Hoodie, Antenne. Haken in den ersten 2 Sekunden, ueber 60 Sekunden, eine fertige Story mit Wendung, Ende laedt zum Kommentieren ein. Erstes Bild muss auch als Vorschaubild gut aussehen.
 Keine bekannten Figuren, Marken oder echten Personen.
 
-Schon verwendet auf -Storybot-: 60 seconds left to exist (Namen/verschwinden, Emma); I am worth exactly zero dollars (Preisschilder ueber den Koepfen, Zaehler laeuft ueber; `beispiel-preisschild/`); This clock takes me at midnight (Silvester-Uhr zeigt einen Namen, Kapuzenmann mit Box, Streichholz, Opa Otto ist der Uhrenwaechter; `beispiel-uhr/`).
+Schon verwendet auf -Storybot-: 60 seconds left to exist (Namen/verschwinden, Emma); I am worth exactly zero dollars (Preisschilder ueber den Koepfen, Zaehler laeuft ueber; `beispiel-preisschild/`); This clock takes me at midnight (Silvester-Uhr zeigt einen Namen, Kapuzenmann mit Box, Streichholz, Opa Otto ist der Uhrenwaechter; `beispiel-uhr/`); One more lie and my house is gone (Haus schrumpft bei jeder Luege, die Luege ist "I'm fine", Buergermeister im Briefkasten; `beispiel-haus/`).
+
+## Neuer Stil seit 31.12.2026 (Wort-Untertitel, Fortschrittsbalken, Stempel)
+Am besten `beispiel-uhr/` oder `beispiel-haus/` als Vorlage nehmen, plus `engine.js`, `chars.js`, `sh.py` von hier:
+- `story.json`: Zeilen mit `*Schluesselwort*` (leuchtet im Untertitel), Sprecherdatei, Pause, Tempo, Tonhoehe.
+- Stimmen in Bloecken je Sprecher erzeugen, als `raw/<name>.wav` ablegen; Wortzeiten mit Speko `audio_transcribe` (`word_timestamps`) als `raw/<name>.json`. `python3 prep.py story.json` schneidet und baut `tl.json`.
+- `kit_a.js`, `kit_b.js`: Stadt, Untertitel, Balken, `stamp`, `emo`, `big`. `shots.js`: nur die Story, `w(zeile,wort)` gibt die Wortzeit.
+- `audio.py` laedt `audio_a.py` und `audio_z.py`. `bash render.sh` rendert beide Haelften.
 
 ## Plan
 `plan-storybot.json`: pro Video ein Eintrag mit `termin` ("JJJJ-MM-TT 09:00" oder "18:00", Berliner Zeit), `titel`, `status` ("bereit"), `video_url` (raw-Adresse mit Commit-Hash) und `caption`. Pro Termin hoechstens ein Eintrag.
