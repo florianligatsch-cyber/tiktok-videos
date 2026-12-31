@@ -15,7 +15,7 @@ Alles in ein Arbeitsverzeichnis kopieren, dazu `mkdir v st`.
 Regeln fuer -Storybot-: komplett Englisch (Stimme, Untertitel, Schilder, Caption, Hashtags). Storybot ist Erzaehler und Hauptfigur: weisser Blockroboter, Bildschirmgesicht, roter Hoodie, Antenne. Haken in den ersten 2 Sekunden, ueber 60 Sekunden, eine fertige Story mit Wendung, Ende laedt zum Kommentieren ein. Erstes Bild muss auch als Vorschaubild gut aussehen.
 Keine bekannten Figuren, Marken oder echten Personen.
 
-Schon verwendet auf -Storybot-: 60 seconds left to exist (Namen/verschwinden, Emma); I am worth exactly zero dollars (Preisschilder ueber den Koepfen, Zaehler laeuft ueber; `beispiel-preisschild/`).
+Schon verwendet auf -Storybot-: 60 seconds left to exist (Namen/verschwinden, Emma); I am worth exactly zero dollars (Preisschilder ueber den Koepfen, Zaehler laeuft ueber; `beispiel-preisschild/`); This clock takes me at midnight (Silvester-Uhr zeigt einen Namen, Kapuzenmann mit Box, Streichholz, Opa Otto ist der Uhrenwaechter; `beispiel-uhr/`).
 
 ## Plan
 `plan-storybot.json`: pro Video ein Eintrag mit `termin` ("JJJJ-MM-TT 09:00" oder "18:00", Berliner Zeit), `titel`, `status` ("bereit"), `video_url` (raw-Adresse mit Commit-Hash) und `caption`. Pro Termin hoechstens ein Eintrag.

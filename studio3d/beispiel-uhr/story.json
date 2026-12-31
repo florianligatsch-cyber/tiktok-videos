@@ -1,0 +1,172 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "f": "a1",
+   "t": "At *midnight,* this clock takes *me.* *Forever!*",
+   "gap": 0.1,
+   "tempo": 1.1
+  },
+  {
+   "i": 1,
+   "f": "a1",
+   "t": "In this town, every New Year's Eve, the big clock shows one *name.* At twelve, that person is *gone.*",
+   "gap": 0.15
+  },
+  {
+   "i": 2,
+   "f": "a1",
+   "t": "Then one *firework* goes up, and *nobody* knows who lights it.",
+   "gap": 0.15
+  },
+  {
+   "i": 3,
+   "f": "a1",
+   "t": "Last year, it took Grandpa *Otto.* This year, it says... *Storybot.*",
+   "gap": 0.2
+  },
+  {
+   "i": 4,
+   "f": "a1",
+   "t": "*Ten* minutes left! Plan one: I hold the clock *still!*",
+   "gap": 0.35
+  },
+  {
+   "i": 5,
+   "f": "a1",
+   "t": "Okay. The clock is *stronger.*",
+   "gap": 0.2
+  },
+  {
+   "i": 6,
+   "f": "a1",
+   "t": "Plan two: I turn the time *back!*",
+   "gap": 0.2
+  },
+  {
+   "i": 7,
+   "f": "ae",
+   "t": "Hey! My bread is *dough* again!",
+   "gap": 0.1,
+   "pitch": 1.02,
+   "tempo": 1.05
+  },
+  {
+   "i": 8,
+   "f": "a2",
+   "t": "Great. Now the whole town runs *backwards.* Except the *clock!*",
+   "gap": 0.15
+  },
+  {
+   "i": 9,
+   "f": "a2",
+   "t": "Plan three: I am a *plant.* Clocks don't take plants.",
+   "gap": 0.15
+  },
+  {
+   "i": 10,
+   "f": "as_",
+   "t": "Mommy? Why is that plant *sweating?*",
+   "gap": 0.35,
+   "pitch": 1.16
+  },
+  {
+   "i": 11,
+   "f": "a2",
+   "t": "*One* minute left. And the tower door *opens.* All by *itself.*",
+   "gap": 0.15
+  },
+  {
+   "i": 12,
+   "f": "a2",
+   "t": "Something *pulls* me in. Up the stairs. And someone is already *waiting.* No *face.* Just a black *hood.*",
+   "gap": 0.3
+  },
+  {
+   "i": 13,
+   "f": "ae",
+   "t": "You're *late,* Storybot.",
+   "gap": 0.2,
+   "pitch": 0.8,
+   "tempo": 0.95
+  },
+  {
+   "i": 14,
+   "f": "a3",
+   "t": "He holds out a *box,* with my *name* on it. *Ten!* *Nine!* *Eight!* I open it. And inside is...",
+   "gap": 0.55
+  },
+  {
+   "i": 15,
+   "f": "a3",
+   "t": "A *match?*",
+   "gap": 0.25
+  },
+  {
+   "i": 16,
+   "f": "ae",
+   "t": "Well, who did you *think* lights the *firework?*",
+   "gap": 0.2,
+   "pitch": 0.9,
+   "tempo": 1.05
+  },
+  {
+   "i": 17,
+   "f": "a3",
+   "t": "Grandpa *Otto?!* You're not *gone?*",
+   "gap": 0.15
+  },
+  {
+   "i": 18,
+   "f": "ae",
+   "t": "I was up here all *year,* keeping your time. You just never looked *up.*",
+   "gap": 0.35,
+   "pitch": 0.9,
+   "tempo": 1.07
+  },
+  {
+   "i": 19,
+   "f": "a3",
+   "t": "*Three!* *Two!* *One!*",
+   "gap": 1.0
+  },
+  {
+   "i": 20,
+   "f": "a4",
+   "t": "And the whole sky turned *gold.*",
+   "gap": 0.5
+  },
+  {
+   "i": 21,
+   "f": "a4",
+   "t": "Otto went *home* to Emma. And *I* keep the clock now. Best *view* in town!",
+   "gap": 0.3
+  },
+  {
+   "i": 22,
+   "f": "a4",
+   "t": "But *wait.* The clock is moving *again.* It's already writing the *next* name!",
+   "gap": 0.15
+  },
+  {
+   "i": 23,
+   "f": "a4",
+   "t": "And I know that name. It's someone *you* know. So quick, *tag* them. Before the *clock* does!",
+   "gap": 0.9
+  }
+ ],
+ "tempo": {
+  "a1": 1.08,
+  "a2": 1.08,
+  "a3": 1.08,
+  "a4": 1.08,
+  "b1": 1.08,
+  "b2": 1.08,
+  "b3": 1.08,
+  "b4": 1.08,
+  "as_": 1.0
+ },
+ "pitch": {
+  "as_": 1.16
+ }
+}
