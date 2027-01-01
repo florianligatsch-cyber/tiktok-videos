@@ -1,0 +1,158 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "f": "b1",
+   "t": "When this number hits *zero,* I *never* speak again!",
+   "gap": 0.1
+  },
+  {
+   "i": 1,
+   "f": "b1",
+   "t": "And every *word* costs *one.* Even *this* one. Ugh!",
+   "gap": 0.1
+  },
+  {
+   "i": 2,
+   "f": "b1",
+   "t": "In this town, everybody gets a *number.* The mayor talked all *day.* Now he's a *mime.*",
+   "gap": 0.15
+  },
+  {
+   "i": 3,
+   "f": "b1",
+   "t": "So I'm saving *three* words. For *Emma.* Before the sun goes *down.*",
+   "gap": 0.15
+  },
+  {
+   "i": 4,
+   "f": "b1",
+   "t": "Plan one: order a pizza without *talking.*",
+   "gap": 1.15
+  },
+  {
+   "i": 5,
+   "f": "be",
+   "t": "Ah! A *whale!* Coming right up!",
+   "gap": 0.35,
+   "pitch": 1.0,
+   "tempo": 1.08
+  },
+  {
+   "i": 6,
+   "f": "b2",
+   "t": "*No!* No, no, no!",
+   "gap": 0.95
+  },
+  {
+   "i": 7,
+   "f": "b2",
+   "t": "*Thank* you, *Otto.*",
+   "gap": 0.2
+  },
+  {
+   "i": 8,
+   "f": "b2",
+   "t": "Plan two: a *parrot* talks for me.",
+   "gap": 0.2
+  },
+  {
+   "i": 9,
+   "f": "bp",
+   "t": "Pizza! Pizza! *Pizza!* Pizza! *Pizza!*",
+   "gap": 0.15,
+   "pitch": 1.5,
+   "tempo": 1.45
+  },
+  {
+   "i": 10,
+   "f": "b2",
+   "t": "Wait. *I* pay for that?!",
+   "gap": 0.25
+  },
+  {
+   "i": 11,
+   "f": "b3",
+   "t": "*Sunset.* And there she is. *Emma.* She has never said a *word* to anyone. Look at her *number.*",
+   "gap": 0.2
+  },
+  {
+   "i": 12,
+   "f": "b3",
+   "t": "I walk over. Deep breath. Exactly *three* left.",
+   "gap": 0.75
+  },
+  {
+   "i": 13,
+   "f": "b3",
+   "t": "*Emma!* Watch *out!*",
+   "gap": 2.7
+  },
+  {
+   "i": 14,
+   "f": "bs",
+   "t": "*Look!*",
+   "gap": 0.3
+  },
+  {
+   "i": 15,
+   "f": "bs",
+   "t": "It's still *three!* And mine is still *one!* Words for somebody *else* are *free!*",
+   "gap": 0.15
+  },
+  {
+   "i": 16,
+   "f": "bs",
+   "t": "When you thanked *Otto,* your number *never* moved!",
+   "gap": 0.15
+  },
+  {
+   "i": 17,
+   "f": "bs",
+   "t": "So, what *were* your three words?",
+   "gap": 0.35
+  },
+  {
+   "i": 18,
+   "f": "b4",
+   "t": "Your... shoe's... *untied.*",
+   "gap": 0.3
+  },
+  {
+   "i": 19,
+   "f": "bs",
+   "t": "That's *why* I fell!",
+   "gap": 0.25
+  },
+  {
+   "i": 20,
+   "f": "be",
+   "t": "Emma! I *adore* those shoes!",
+   "gap": 0.25,
+   "pitch": 0.9,
+   "tempo": 1.05
+  },
+  {
+   "i": 21,
+   "f": "b4",
+   "t": "Now *you!* One kind word. It's *free.* Who *gets* it?",
+   "gap": 0.2
+  },
+  {
+   "i": 22,
+   "f": "b4",
+   "t": "And hey, check *your* shoes.",
+   "gap": 0.9
+  }
+ ],
+ "tempo": {
+  "b1": 1.07,
+  "b2": 1.06,
+  "b3": 1.05,
+  "b4": 1.03,
+  "bs": 1.03
+ },
+ "pitch": {
+  "bs": 1.16
+ }
+}

@@ -15,7 +15,7 @@ Alles in ein Arbeitsverzeichnis kopieren, dazu `mkdir v st`.
 Regeln fuer -Storybot-: komplett Englisch (Stimme, Untertitel, Schilder, Caption, Hashtags). Storybot ist Erzaehler und Hauptfigur: weisser Blockroboter, Bildschirmgesicht, roter Hoodie, Antenne. Haken in den ersten 2 Sekunden, ueber 60 Sekunden, eine fertige Story mit Wendung, Ende laedt zum Kommentieren ein. Erstes Bild muss auch als Vorschaubild gut aussehen.
 Keine bekannten Figuren, Marken oder echten Personen.
 
-Schon verwendet auf -Storybot-: 60 seconds left to exist (Namen/verschwinden, Emma); I am worth exactly zero dollars (Preisschilder ueber den Koepfen, Zaehler laeuft ueber; `beispiel-preisschild/`); This clock takes me at midnight (Silvester-Uhr zeigt einen Namen, Kapuzenmann mit Box, Streichholz, Opa Otto ist der Uhrenwaechter; `beispiel-uhr/`); One more lie and my house is gone (Haus schrumpft bei jeder Luege, die Luege ist "I'm fine", Buergermeister im Briefkasten; `beispiel-haus/`); My shadow just ran away (Storybot jagt seinen Schatten bis Sonnenuntergang und ist selbst der Schatten; `beispiel-schatten/` mit eigener `engine.js`: Figuren ohne Schattenwurf).
+Schon verwendet auf -Storybot-: 60 seconds left to exist (Namen/verschwinden, Emma); I am worth exactly zero dollars (Preisschilder ueber den Koepfen, Zaehler laeuft ueber; `beispiel-preisschild/`); This clock takes me at midnight (Silvester-Uhr zeigt einen Namen, Kapuzenmann mit Box, Streichholz, Opa Otto ist der Uhrenwaechter; `beispiel-uhr/`); One more lie and my house is gone (Haus schrumpft bei jeder Luege, die Luege ist "I'm fine", Buergermeister im Briefkasten; `beispiel-haus/`); My shadow just ran away (Storybot jagt seinen Schatten bis Sonnenuntergang und ist selbst der Schatten; `beispiel-schatten/` mit eigener `engine.js`: Figuren ohne Schattenwurf); Every word costs me one (Zaehler faellt mit jedem gesprochenen Wort, Wal statt Pizza, Papagei, Emmas erstes Wort, Worte fuer andere sind gratis, "your shoe's untied"; `beispiel-worte/`).
 
 ## Neuer Stil seit 31.12.2026 (Wort-Untertitel, Fortschrittsbalken, Stempel)
 Am besten `beispiel-uhr/` oder `beispiel-haus/` als Vorlage nehmen, plus `engine.js`, `chars.js`, `sh.py` von hier:
@@ -23,6 +23,8 @@ Am besten `beispiel-uhr/` oder `beispiel-haus/` als Vorlage nehmen, plus `engine
 - Stimmen in Bloecken je Sprecher erzeugen, als `raw/<name>.wav` ablegen; Wortzeiten mit Speko `audio_transcribe` (`word_timestamps`) als `raw/<name>.json`. `python3 prep.py story.json` schneidet und baut `tl.json`.
 - `kit_a.js`, `kit_b.js`: Stadt, Untertitel, Balken, `stamp`, `emo`, `big`. `shots.js`: nur die Story, `w(zeile,wort)` gibt die Wortzeit.
 - `audio.py` laedt `audio_a.py` und `audio_z.py`. `bash render.sh` rendert beide Haelften.
+
+Gelernt aus den Zahlen bis 01.01.2027: Der groesste Teil springt in Sekunde 2 bis 5 ab (von 100 % auf rund 20 %), oft genau beim ersten Schnitt auf die Stadt-Totale. Deshalb die ersten 6 Sekunden bei Storybot und der Gefahr bleiben, keine Totale, Regel am eigenen Leib zeigen. Wer nach 10 Sekunden noch da ist, bleibt meist lange.
 
 ## Plan
 `plan-storybot.json`: pro Video ein Eintrag mit `termin` ("JJJJ-MM-TT 09:00" oder "18:00", Berliner Zeit), `titel`, `status` ("bereit"), `video_url` (raw-Adresse mit Commit-Hash) und `caption`. Pro Termin hoechstens ein Eintrag.
