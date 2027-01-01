@@ -1,0 +1,142 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "f": "n1",
+   "t": "*Tomorrow's* newspaper just came. And it says, I'm *gone!*",
+   "gap": 0.1
+  },
+  {
+   "i": 1,
+   "f": "n1",
+   "t": "And this paper is *never* wrong.",
+   "gap": 0.12
+  },
+  {
+   "i": 2,
+   "f": "n1",
+   "t": "In this town, the news comes one day *early.* Yesterday it said: *mayor* loses his *pants.*",
+   "gap": 0.25
+  },
+  {
+   "i": 3,
+   "f": "ne",
+   "t": "*Nobody* look!",
+   "gap": 0.3,
+   "pitch": 0.92,
+   "tempo": 1.0
+  },
+  {
+   "i": 4,
+   "f": "n1",
+   "t": "So I have until *midnight.* How do you *not* disappear?",
+   "gap": 0.2
+  },
+  {
+   "i": 5,
+   "f": "n2",
+   "t": "Plan one: *pillows.* Now *nothing* can hurt me!",
+   "gap": 1.5
+  },
+  {
+   "i": 6,
+   "f": "n2",
+   "t": "Okay. *Bad* idea.",
+   "gap": 0.2
+  },
+  {
+   "i": 7,
+   "f": "n2",
+   "t": "Plan two: I *hide.* In a box. *Nobody* can take me in here.",
+   "gap": 0.35
+  },
+  {
+   "i": 8,
+   "f": "n2",
+   "t": "Wait. Who put *stamps* on this? To the *moon?!*",
+   "gap": 1.1
+  },
+  {
+   "i": 9,
+   "f": "n3",
+   "t": "The harder I *run* from it, the *closer* it gets.",
+   "gap": 0.2
+  },
+  {
+   "i": 10,
+   "f": "n3",
+   "t": "So, *who* writes this thing? *One* window is still lit. *Ten* minutes left.",
+   "gap": 0.35
+  },
+  {
+   "i": 11,
+   "f": "n3",
+   "t": "*Hey!* Who wants me *gone?!*",
+   "gap": 0.7
+  },
+  {
+   "i": 12,
+   "f": "ns",
+   "t": "*Me.*",
+   "gap": 0.45
+  },
+  {
+   "i": 13,
+   "f": "n3",
+   "t": "*Emma?*",
+   "gap": 0.35
+  },
+  {
+   "i": 14,
+   "f": "ns",
+   "t": "You folded it *wrong,* silly!",
+   "gap": 0.7
+  },
+  {
+   "i": 15,
+   "f": "n4",
+   "t": "Storybot gone... *fishing?*",
+   "gap": 0.35
+  },
+  {
+   "i": 16,
+   "f": "ns",
+   "t": "With *me!* I just write what I *wish.* And then people make it *true.*",
+   "gap": 0.25
+  },
+  {
+   "i": 17,
+   "f": "n4",
+   "t": "The mayor was so *scared,* he held his pants too *tight.* And I ran so *hard,* I almost *did* disappear.",
+   "gap": 0.25
+  },
+  {
+   "i": 18,
+   "f": "n4",
+   "t": "So at midnight, I *was* gone. *Fishing.*",
+   "gap": 0.35
+  },
+  {
+   "i": 19,
+   "f": "n4",
+   "t": "But this morning, a *new* paper came. And it's about *you.*",
+   "gap": 0.25
+  },
+  {
+   "i": 20,
+   "f": "n4",
+   "t": "The headline is *empty.* So what should it *say?* *Careful.* It's never *wrong.*",
+   "gap": 1.0
+  }
+ ],
+ "tempo": {
+  "n1": 1.05,
+  "n2": 1.05,
+  "n3": 1.05,
+  "n4": 1.05,
+  "ns": 1.02
+ },
+ "pitch": {
+  "ns": 1.16
+ }
+}
