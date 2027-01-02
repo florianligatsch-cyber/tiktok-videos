@@ -1,0 +1,159 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "f": "z1",
+   "t": "If I *stop* pressing this button, this whole town is *gone!*",
+   "gap": 0.1
+  },
+  {
+   "i": 1,
+   "f": "z1",
+   "t": "It only gives me *ten* seconds. *Every.* *Single.* *Time.*",
+   "gap": 0.2
+  },
+  {
+   "i": 2,
+   "f": "z1",
+   "t": "In this town, somebody has pressed it for a *hundred* years. And today, it's *my* turn.",
+   "gap": 0.2
+  },
+  {
+   "i": 3,
+   "f": "z1",
+   "t": "*Nobody* knows what happens at *zero.* But every time I'm *late,* the whole ground *shakes!*",
+   "gap": 0.35
+  },
+  {
+   "i": 4,
+   "f": "z2",
+   "t": "Plan one: a *chicken.* Peck, peck, *peck.* *Genius!*",
+   "gap": 0.3
+  },
+  {
+   "i": 5,
+   "f": "z2",
+   "t": "Wait. Why is she *sitting* down?",
+   "gap": 0.4
+  },
+  {
+   "i": 6,
+   "f": "z2",
+   "t": "*No,* no, no! An *egg?!*",
+   "gap": 1.05
+  },
+  {
+   "i": 7,
+   "f": "z2",
+   "t": "Plan two: the *mayor* takes the night shift.",
+   "gap": 0.2
+  },
+  {
+   "i": 8,
+   "f": "ze",
+   "t": "You can *trust* me!",
+   "gap": 1.3,
+   "pitch": 0.97
+  },
+  {
+   "i": 9,
+   "f": "z2",
+   "t": "He lasted *four* seconds.",
+   "gap": 0.55
+  },
+  {
+   "i": 10,
+   "f": "z3",
+   "t": "*Midnight.* I can't feel my *finger.* I'm so *tired.* And then, somebody *grabs* my hand!",
+   "gap": 0.25
+  },
+  {
+   "i": 11,
+   "f": "z3",
+   "t": "*Emma!* Let *go!* We're all gonna...",
+   "gap": 0.2
+  },
+  {
+   "i": 12,
+   "f": "zs",
+   "t": "Did anybody ever *clean* this thing?",
+   "gap": 0.5
+  },
+  {
+   "i": 13,
+   "f": "z3",
+   "t": "S, N, O... *Snooze?!*",
+   "gap": 0.25
+  },
+  {
+   "i": 14,
+   "f": "zs",
+   "t": "It's just an *alarm* clock!",
+   "gap": 0.3
+  },
+  {
+   "i": 15,
+   "f": "z3",
+   "t": "*Three.* *Two.* *One.*",
+   "gap": 1.9,
+   "sil": 0.55
+  },
+  {
+   "i": 16,
+   "f": "z4",
+   "t": "And then, the hill *opened* its *eyes.*",
+   "gap": 0.5
+  },
+  {
+   "i": 17,
+   "f": "ze",
+   "t": "Is it *morning?* *Finally!*",
+   "gap": 0.3,
+   "pitch": 0.74,
+   "tempo": 0.92
+  },
+  {
+   "i": 18,
+   "f": "z4",
+   "t": "We built our town on a sleeping *giant.* And for a hundred *years,* we kept hitting his *snooze* button!",
+   "gap": 0.25
+  },
+  {
+   "i": 19,
+   "f": "ze",
+   "t": "I am so *late* for *breakfast!*",
+   "gap": 0.25,
+   "pitch": 0.74,
+   "tempo": 0.92
+  },
+  {
+   "i": 20,
+   "f": "z4",
+   "t": "So he stood *up.* With our whole *town* on his *head.*",
+   "gap": 0.35
+  },
+  {
+   "i": 21,
+   "f": "z4",
+   "t": "And *now,* we wake up somewhere *new,* every single *morning.*",
+   "gap": 0.35
+  },
+  {
+   "i": 22,
+   "f": "z4",
+   "t": "So, how often did *you* hit snooze today? *Careful.* Something under *your* bed just *moved.*",
+   "gap": 1.3
+  }
+ ],
+ "tempo": {
+  "z1": 1.05,
+  "z2": 1.05,
+  "z3": 1.05,
+  "z4": 1.05,
+  "ze": 1.05,
+  "zs": 1.03
+ },
+ "pitch": {
+  "zs": 1.16
+ }
+}

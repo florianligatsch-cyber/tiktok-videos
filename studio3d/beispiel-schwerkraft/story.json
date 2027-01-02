@@ -1,0 +1,142 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "f": "g1",
+   "t": "If I *let go,* I fall into the *sky!*",
+   "gap": 0.1
+  },
+  {
+   "i": 1,
+   "f": "g1",
+   "t": "In this town, you *pay* for gravity. And mine just got *cancelled!*",
+   "gap": 0.15
+  },
+  {
+   "i": 2,
+   "f": "g1",
+   "t": "First, your *hat* floats away. Then, your *memory.* And at *zero* percent... *you.*",
+   "gap": 0.25
+  },
+  {
+   "i": 3,
+   "f": "g1",
+   "t": "So *who* cancelled me? I bet it was the *mayor.*",
+   "gap": 0.25
+  },
+  {
+   "i": 4,
+   "f": "g2",
+   "t": "Plan one: really *heavy* boots. *Genius!*",
+   "gap": 1.0
+  },
+  {
+   "i": 5,
+   "f": "g2",
+   "t": "Okay. The boots *stayed.* *I* didn't.",
+   "gap": 0.25
+  },
+  {
+   "i": 6,
+   "f": "g2",
+   "t": "Plan two: I hold on to a *cow.*",
+   "gap": 1.0
+  },
+  {
+   "i": 7,
+   "f": "g2",
+   "t": "Great. Now we have a *flying* cow.",
+   "gap": 0.3
+  },
+  {
+   "i": 8,
+   "f": "g3",
+   "t": "*Five* percent left! Who *cancelled* my gravity?!",
+   "gap": 0.25
+  },
+  {
+   "i": 9,
+   "f": "ge",
+   "t": "Let me *see.* It says here: *you* did!",
+   "gap": 0.25
+  },
+  {
+   "i": 10,
+   "f": "g3",
+   "t": "*Me?!* Why would *I* do that?",
+   "gap": 0.25
+  },
+  {
+   "i": 11,
+   "f": "ge",
+   "t": "You said you would *forget.* So you left a *note.*",
+   "gap": 0.7
+  },
+  {
+   "i": 12,
+   "f": "gs",
+   "t": "You gave *yours* to *me!*",
+   "gap": 0.35
+  },
+  {
+   "i": 13,
+   "f": "g3",
+   "t": "And then, I *remembered.* Yesterday, *Emma* was floating away. She had nothing left to *pay.* So I said: take *mine.*",
+   "gap": 0.35
+  },
+  {
+   "i": 14,
+   "f": "g4",
+   "t": "*Zero* percent. And *up* I go.",
+   "gap": 0.7
+  },
+  {
+   "i": 15,
+   "f": "gs",
+   "t": "*Got* you! I'm *not* letting go!",
+   "gap": 0.25
+  },
+  {
+   "i": 16,
+   "f": "g4",
+   "t": "Then, the *baker* grabbed Emma. *Otto* grabbed the baker. And somebody grabbed the *cow.*",
+   "gap": 0.3
+  },
+  {
+   "i": 17,
+   "f": "g4",
+   "t": "And suddenly, we all came *down!* Because gravity isn't something you *buy.* It's somebody who won't let *go.*",
+   "gap": 0.45
+  },
+  {
+   "i": 18,
+   "f": "g4",
+   "t": "Now, *nobody* pays anymore. Well, except the *mayor.*",
+   "gap": 0.25
+  },
+  {
+   "i": 19,
+   "f": "ge",
+   "t": "*Hello?* Anybody?",
+   "gap": 0.4
+  },
+  {
+   "i": 20,
+   "f": "g4",
+   "t": "So, look down at your *feet.* And tag the *one* who'd never let *you* go.",
+   "gap": 0.8
+  }
+ ],
+ "tempo": {
+  "g1": 1.05,
+  "g2": 1.05,
+  "g3": 1.05,
+  "g4": 1.05,
+  "ge": 1.05,
+  "gs": 1.03
+ },
+ "pitch": {
+  "gs": 1.16,
+  "ge": 0.97
+ }
+}
